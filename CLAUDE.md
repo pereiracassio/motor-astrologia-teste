@@ -89,3 +89,10 @@ Servir a pasta com `python3 -m http.server`, abrir no Chromium (Playwright) inte
 - [ ] 5. Página pública `anamnese.html?c=<chave>` (paciente preenche, rascunho no aparelho, envia).
 - [ ] 6. Teste real dele com uma paciente de verdade (ou com ele mesmo) e ajustes.
 - [ ] 7. Depois, se ele pedir: materiais por paciente (PDFs, links) e lembrete das sessões.
+
+## PUBLICAR NA `main`: SÓ COM "PODE PUBLICAR" EXPLÍCITO, E TUDO DE UMA VEZ (04/11/2026) — regra dele, vale acima de qualquer outra
+
+**Só publicar (`git push ... :main`) quando o astrólogo disser, com todas as letras, "pode publicar".** Nenhuma outra frase vale como ordem: "rodei o SQL", "ficou bom", "gostei", "pode ficar assim", "tá ótimo", resposta a um teste ou a uma pergunta minha. Já houve publicação por interpretar uma dessas como "sim", e ele ficou (com razão) bravo.
+- **Publicar tudo de uma vez.** Ele quer fazer tudo o que tem para ser feito e só então publicar; nunca publicar "de picado", uma coisa por vez, nem toda vez que uma coisa fica pronta. Terminou uma parte? Commit e push da BRANCH (nunca da `main`), e seguir para o que falta.
+- Cada "pode publicar" vale só para o que estava pronto naquela hora; coisa nova depois precisa de outra ordem.
+- Não repetir SQL que ele já disse que rodou (nem se der erro: dizer só o que está errado, ex.: projeto do Supabase errado; o do Astro Hellenic NÃO é o do Falando de Astrologia).
