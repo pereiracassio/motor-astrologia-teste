@@ -96,3 +96,9 @@ Servir a pasta com `python3 -m http.server`, abrir no Chromium (Playwright) inte
 - **Publicar tudo de uma vez.** Ele quer fazer tudo o que tem para ser feito e só então publicar; nunca publicar "de picado", uma coisa por vez, nem toda vez que uma coisa fica pronta. Terminou uma parte? Commit e push da BRANCH (nunca da `main`), e seguir para o que falta.
 - Cada "pode publicar" vale só para o que estava pronto naquela hora; coisa nova depois precisa de outra ordem.
 - Não repetir SQL que ele já disse que rodou (nem se der erro: dizer só o que está errado, ex.: projeto do Supabase errado; o do Astro Hellenic NÃO é o do Falando de Astrologia).
+
+## ANTES DE MEXER EM QUALQUER COISA: ver como está a `main` (19/11/2026) — bronca dele, vale acima de qualquer outra
+**A `main` é a verdade, não a branch.** Outras conversas publicam na `main` (e a conversa de ontem já tinha feito, nela, o que eu refiz por cima em 19/11: reescrevi o Curso inteiro em cima de uma branch velha e só depois descobri que as aulas ao vivo já estavam certas lá). Ele ficou, com razão, furioso.
+- **No começo de TODO pedido, antes de abrir qualquer arquivo para editar:** `git fetch origin main`, ver o que entrou (`git log HEAD..origin/main`) e juntar na branch (`git merge origin/main`). Só então ler o código e mexer. Fazer de novo antes de reescrever qualquer tela inteira, e antes de dizer "feito".
+- **Ler como a `main` faz a coisa antes de refazê-la.** Se o que ele pede já existe lá, dizer, em vez de reescrever.
+- Nunca reescrever por cima de uma versão velha da branch: o resultado apaga trabalho de outra conversa.
